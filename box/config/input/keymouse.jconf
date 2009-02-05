@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?org-vrjuggler-jccl-settings configuration.version="3.0"?>
+<configuration xmlns="http://www.vrjuggler.org/jccl/xsd/3.0/configuration" name="C:\Documents and Settings\Phani\Desktop\keymouse.jconf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.vrjuggler.org/jccl/xsd/3.0/configuration http://www.vrjuggler.org/jccl/xsd/3.0/configuration.xsd">
+   <elements>
+      <simulated_digital_device name="SimulatedDigitalDevice0" version="2">
+         <keyboard_mouse_proxy>KeyMouse</keyboard_mouse_proxy>
+         <key_pair>
+            <key_modifier_pair name="esc" version="1">
+               <modifier_key>-1</modifier_key>
+               <key>KEY_ESC</key>
+            </key_modifier_pair>
+         </key_pair>
+         <device_host />
+      </simulated_digital_device>
+      <keyboard_mouse_proxy name="KeyMouse" version="1">
+         <device>Keyboard/MouseInputHandler0</device>
+      </keyboard_mouse_proxy>
+      <keyboard_mouse_device name="Keyboard/MouseInputHandler0" version="1">
+         <mouse_sensitivity>1.0</mouse_sensitivity>
+         <device_host />
+      </keyboard_mouse_device>
+      <digital_proxy name="DigitalProxy0" version="1">
+         <device>SimulatedDigitalDevice0</device>
+         <unit>0</unit>
+      </digital_proxy>
+   </elements>
+</configuration>
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?org-vrjuggler-jccl-settings configuration.version="3.0"?>
+<configuration xmlns="http://www.vrjuggler.org/jccl/xsd/3.0/configuration" name="C:\Documents and Settings\Phani\Desktop\cubedemo\cubedemo\config\rumblepad.jconf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.vrjuggler.org/jccl/xsd/3.0/configuration http://www.vrjuggler.org/jccl/xsd/3.0/configuration.xsd">
+   <elements>
+      <directx_joystick name="DirectXJoystick0" version="1">
+         <min>0.0</min>
+         <max>255.0</max>
+         <device_host />
+      </directx_joystick>
+      <input_manager name="InputManager0" version="2">
+         <driver>DirectXJoystick_drv</driver>
+      </input_manager>
+      <analog_proxy name="CameraSlewX" version="1">
+         <device>DirectXJoystick0</device>
+         <unit>0</unit>
+      </analog_proxy>
+      <analog_proxy name="CameraSlewY" version="1">
+         <device>DirectXJoystick0</device>
+         <unit>1</unit>
+      </analog_proxy>
+      <digital_proxy name="J0_X" version="1">
+         <device>DirectXJoystick0</device>
+         <unit>0</unit>
+      </digital_proxy>
+      <digital_proxy name="CubeZPos" version="1">
+         <device>DirectXJoystick0</device>
+         <unit>1</unit>
+      </digital_proxy>
+      <digital_proxy name="CubeZNeg" version="1">
+         <device>DirectXJoystick0</device>
+         <unit>2</unit>
+      </digital_proxy>
+   </elements>
+</configuration>
+
