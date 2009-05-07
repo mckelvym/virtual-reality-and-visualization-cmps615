@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?org-vrjuggler-jccl-settings configuration.version="3.0"?>
+<configuration xmlns="http://www.vrjuggler.org/jccl/xsd/3.0/configuration" name="/home/vrlab/kxd9693/ChrisLens/bin/config/vrpn_is900.jconf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.vrjuggler.org/jccl/xsd/3.0/configuration http://www.vrjuggler.org/jccl/xsd/3.0/configuration.xsd">
+   <elements>
+      <vrpn name="VRPN" version="2">
+         <tracker_server>IS900_Tracker@tcp://localhost:3883</tracker_server>
+         <button_server>IS900_Button@tcp://localhost:3883</button_server>
+         <analog_server>IS900_Button@tcp://localhost:3883</analog_server>
+         <tracker_count>3</tracker_count>
+         <button_count>6</button_count>
+         <analog_count>2</analog_count>
+         <min>-1.0</min>
+         <max>1.0</max>
+         <position_filters>
+            <position_transform_filter name="IS900" version="1">
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>2.75</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_rotation>90.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <custom_scale>1.0</custom_scale>
+               <device_units>1.0</device_units>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.0</post_translate>
+               <post_rotation>0.0</post_rotation>
+               <post_rotation>0.0</post_rotation>
+               <post_rotation>0.0</post_rotation>
+            </position_transform_filter>
+         </position_filters>
+         <device_host />
+      </vrpn>
+      <position_proxy name="VRPN0" version="1">
+         <device>VRPN</device>
+         <unit>0</unit>
+         <position_filters>
+            <position_transform_filter name="HMD_to_EyeCenter" version="1">
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <custom_scale>1.0</custom_scale>
+               <device_units>1.0</device_units>
+               <post_translate>-0.1</post_translate>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.05</post_translate>
+               <post_rotation>-90.0</post_rotation>
+               <post_rotation>90.0</post_rotation>
+               <post_rotation>0.0</post_rotation>
+            </position_transform_filter>
+         </position_filters>
+      </position_proxy>
+      <input_manager name="VRPN-Driver" version="2">
+         <driver>VRPN_drv</driver>
+      </input_manager>
+      <position_proxy name="VRPN1_Wand" version="1">
+         <device>VRPN</device>
+         <unit>1</unit>
+         <position_filters>
+            <position_transform_filter name="Wand_to_Controller" version="1">
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <custom_scale>1.0</custom_scale>
+               <device_units>1.0</device_units>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.0</post_translate>
+               <post_rotation>0.0</post_rotation>
+               <post_rotation>-90.0</post_rotation>
+               <post_rotation>0.0</post_rotation>
+            </position_transform_filter>
+         </position_filters>
+      </position_proxy>
+      <position_proxy name="VRPN2_HMD" version="1">
+         <device>VRPN</device>
+         <unit>2</unit>
+         <position_filters>
+            <position_transform_filter name="Tracker_to_EyeCenter" version="1">
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_translate>0.0</pre_translate>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <pre_rotation>0.0</pre_rotation>
+               <custom_scale>1.0</custom_scale>
+               <device_units>1.0</device_units>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.0</post_translate>
+               <post_translate>0.25</post_translate>
+               <post_rotation>0.0</post_rotation>
+               <post_rotation>-110.0</post_rotation>
+               <post_rotation>90.0</post_rotation>
+            </position_transform_filter>
+         </position_filters>
+      </position_proxy>
+      <digital_proxy name="VRPN_WandYellowButton" version="1">
+         <device>VRPN</device>
+         <unit>0</unit>
+      </digital_proxy>
+      <digital_proxy name="VRPN_WandRedButton" version="1">
+         <device>VRPN</device>
+         <unit>1</unit>
+      </digital_proxy>
+      <digital_proxy name="VRPN_WandGreenButton" version="1">
+         <device>VRPN</device>
+         <unit>2</unit>
+      </digital_proxy>
+      <digital_proxy name="VRPN_WandBlueButton" version="1">
+         <device>VRPN</device>
+         <unit>3</unit>
+      </digital_proxy>
+      <digital_proxy name="VRPN_WandJoystickButton" version="1">
+         <device>VRPN</device>
+         <unit>4</unit>
+      </digital_proxy>
+      <digital_proxy name="VRPN_WandTriggerButton" version="1">
+         <device>VRPN</device>
+         <unit>5</unit>
+      </digital_proxy>
+   </elements>
+</configuration>
+
