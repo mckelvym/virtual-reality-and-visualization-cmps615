@@ -19,6 +19,7 @@ These files are from other sources:
 
 - `project_proposal.odt`: the project proposal, with the plan for each week.
 - `report.odt`: the final report, "A Particle-based Virtual Roman Candle".
+- `project_proposal.pdf` and `report.pdf`: PDF exports of the two documents, made in 2026 with LibreOffice.
 
 The virtual world has a textured ground model and a candle: a textured cylinder that follows the pose of the wand. When the tip of the candle moves faster than a configured speed, the candle fires a projectile. The path of each projectile is a natural cubic spline through 4 control points. The first point is at the candle base. The program calculates the other points from Gaussian random values for the distance along the candle direction and for the distance to the side. Each projectile has particles for the spark trail and for the explosion at the end of the path. The particle start speeds and colors also come from Gaussian random values. The program keeps a number of projectile paths in memory and uses them again. `config.txt` sets the parameters, and the `juggler_configs*.txt` files list the VR Juggler configurations for each device setup (standalone, wand and monitor, wand and HMD, wand and projector).
 
